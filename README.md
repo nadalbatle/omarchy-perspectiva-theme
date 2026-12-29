@@ -12,7 +12,7 @@ omarchy theme install https://github.com/nadalbatle/omarchy-perspectiva-theme
 
 ## Wallpapers
 
-Six, all 3840x2160. The first two have an intro that plays when the wallpaper is set: the polyhedra are engraved line by line, and a torch lights the prison as the camera draws back.
+Nine, all 3840x2160. Three have an intro that plays when the wallpaper is set: the polyhedra are engraved line by line, a torch lights the prison as the camera draws back, and the rings grow tooth by tooth.
 
 | Wallpaper | Work | Source |
 | --- | --- | --- |
@@ -22,6 +22,9 @@ Six, all 3840x2160. The first two have an intro that plays when the wallpaper is
 | `4-conos-imposibles` | Jost Amman after Wenzel Jamnitzer, *Perspectiva Corporum Regularium*, 1568 | The Metropolitan Museum of Art, CC0 (MM22929) |
 | `5-el-caballete` | Giovanni Battista Piranesi, *The Sawhorse*, 1750-1758 | National Gallery of Art, Washington, CC0 (33737) |
 | `6-espirales` | Jost Amman after Wenzel Jamnitzer, *Perspectiva Corporum Regularium*, 1568 | Cooper Hewitt, public domain (18418173) |
+| `7-anillos` (intro) | Jost Amman after Wenzel Jamnitzer, *Perspectiva Corporum Regularium*, 1568 | Cooper Hewitt, public domain (18418179) |
+| `8-conos-retorcidos` | Jost Amman after Wenzel Jamnitzer, *Perspectiva Corporum Regularium*, 1568 | Cooper Hewitt, public domain (18418171) |
+| `9-estrella-enjaulada` | Jost Amman after Wenzel Jamnitzer, *Perspectiva Corporum Regularium*, 1568 | The Metropolitan Museum of Art, CC0 (DP239933) |
 
 The scans come from Wikimedia Commons. They were cropped, toned to the palette, and in Jamnitzer's plates inverted, with the plate letters removed.
 
