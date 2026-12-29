@@ -25,6 +25,10 @@ Six, all 3840x2160. The first two have an intro that plays when the wallpaper is
 
 The scans come from Wikimedia Commons. They were cropped, toned to the palette, and in Jamnitzer's plates inverted, with the plate letters removed.
 
+## Logo
+
+`logo.txt` takes the place of the Omarchy logo in About while the theme is on, unless you have set one of your own: an openwork icosidodecahedron with a star inside, after Jamnitzer's polyhedra. It is an original drawing, rendered in 3D and turned into block characters.
+
 ## License
 
-The palette, the edits and the intros are under the [MIT License](LICENSE). The original works are in the public domain.
+The palette, the logo, the edits and the intros are under the [MIT License](LICENSE). The original works are in the public domain.

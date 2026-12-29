@@ -1,5 +1,9 @@
+[theme]
+name = "Perspectiva"
+description = "Impossible space in ink and brass"
 mode = "dark"
 
+[dark.colors]
 accent = "#d3a35a"
 selection = "#4a3722"
 muted = "#7d6a52"
@@ -29,3 +33,6 @@ bright_green = "#b3bf88"
 bright_cyan = "#a0c4b8"
 bright_blue = "#a2bacd"
 bright_magenta = "#cda1b8"
+
+[branding]
+about = "logo.txt"
