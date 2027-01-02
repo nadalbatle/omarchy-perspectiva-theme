@@ -10,6 +10,8 @@ A dark sepia theme for [Omarchy](https://omarchy.org) made from three old master
 omarchy theme install https://github.com/nadalbatle/omarchy-perspectiva-theme
 ```
 
+It works from Omarchy 4.6 on. `colors.toml` is there for 4.6, which does not read `theme.toml`.
+
 ## Wallpapers
 
 Nine, all 3840x2160. Three have an intro that plays when the wallpaper is set: the polyhedra are engraved line by line, a torch lights the prison as the camera draws back, and the rings grow tooth by tooth.
